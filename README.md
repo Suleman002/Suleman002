@@ -35,6 +35,18 @@ Active freelance projects with live demonstrations. Client source code remains p
 | E-commerce Catalog | Product catalog with category, brand and product management | [View project](https://ecomerce.hotfixai.tech/) |
 | Rent-a-Car | Vehicle rental web application | [View project](https://rent-a-car.hotfixai.tech/) |
 
+## Additional professional projects
+
+Selected projects from my previous professional experience and current client work.
+
+| Project | Overview | Website |
+| --- | --- | --- |
+| PrintVanta Studio | Custom printing platform with Next.js storefront, Laravel API and automated deployment | [Visit website](https://printvantastudio.com/) |
+| Mosafir | Travel booking platform and customer service workflows | [Visit website](https://mosafir.pk/) |
+| Valli Opticians | Optical services website | [Visit website](https://www.valliopticians.co.uk/) |
+| Platia360 | Professional web project | [Visit website](https://www.platia360.com/) |
+| Blue Dolphin Car Wash | Automotive services website | [Visit website](https://bluedolphincarwash.ae/) |
+
 ## Engineering focus
 
 - Designing maintainable backend services and secure APIs.
